@@ -208,3 +208,37 @@ __marimo__/
 
 tesla_db.zip
 tesla_db
+uv.lock
+/.lock
+tesla_db
+data
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# Mac & Windows
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tooling caches
+.deepeval/
+
+# Data dumps / archives
+*.zip
+data/tesla-annual-reports/*.pdf
+
+# Dependency lock (ignore if not enforcing reproducibility)
+uv.lock
